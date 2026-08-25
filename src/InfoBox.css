@@ -1,0 +1,17 @@
+.InfoBox{
+    text-align: center;
+   
+   
+
+   
+}
+.cardcontainer{
+    display: flex;
+    justify-content: center;
+   
+   
+
+}
+.border{
+    border: 1px solid rgb(0,0,255);
+}
